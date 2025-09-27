@@ -1,0 +1,18 @@
+# Environment variables - IMPORTANT!
+.env
+
+# Python virtual environment
+venv/
+/venv/
+
+# Vector database persistence folder
+vector_db/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# IDE/OS specific files
+.idea/
+.vscode/
+.DS_Store
